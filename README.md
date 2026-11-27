@@ -3,6 +3,22 @@
 Posters collected by: [@kozaka93](https://github.com/kozaka93)
 
 ---
+## Academic year 2026/2027
+
+### [Data Visualization Techniques](https://github.com/kozaka93/posters/tree/main/2026-2027/DataVisualizationTechniques)
+
+Instructors: [@kozaka93](https://github.com/kozaka93) [@danielewskai](https://github.com/danielewskai) [@rymmik](https://github.com/rymmik) [@woznicak](https://github.com/woznicak)
+
+### [Introduction to exploratory data analysis]()
+
+Instructors: [@kozaka93](https://github.com/kozaka93) 
+
+
+
+
+
+
+---
 ## Academic year 2025/2026
 
 ### [Data Visualization Techniques](https://github.com/kozaka93/posters/tree/main/2025-2026/DataVisualizationTechniques)
